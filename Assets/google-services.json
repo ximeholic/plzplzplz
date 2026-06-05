@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "790901294956",
+    "firebase_url": "https://inmersatourf-default-rtdb.firebaseio.com",
+    "project_id": "inmersatourf",
+    "storage_bucket": "inmersatourf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790901294956:android:e4be9fed537bc3cbd79549",
+        "android_client_info": {
+          "package_name": "inmersa.tour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1UfTE3zuMgl2425Ue48ZQRe2eRySq5tQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
